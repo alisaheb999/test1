@@ -1,16 +1,1 @@
-{
-  "files": [
-    {
-      "path": "resources/app.asar",
-      "sha256": "315652d9fd9451ec70948e32bccdacfc3d7e4dcdb26f97364851bbeba72ff750",
-      "size": 4432691
-    }
-  ],
-  "mandatory": false,
-  "notes": "v1.2.0: lock self-test (fail-closed Bengali warning when a lock stops applying), credit-drop guard (blocks generation and reports when Flow credits fall), logged-out detection + session age, generation counting, rollback from the Ghostae menu, and a hardened Setup.exe that can never die silently on launch (first-statement logging, panic MessageBox, --debug console mode). Price ৳499/month.",
-  "runtimeSha256": "ac3d48db58ca5abacfa2d60d548a0bee155bdb56c270914c45845fd855eec619",
-  "runtimeUrl": "https://github.com/alisaheb999/test1/releases/download/v1.1.0/Ghostae-Flow-runtime-win-x64.zip",
-  "runtimeVersion": "36.9.5",
-  "setupUrl": "https://github.com/alisaheb999/test1/releases/download/v1.1.0/Ghostae-Flow-Setup.exe",
-  "version": "1.2.0"
-}
+{"files":[{"path":"resources/app.asar","sha256":"c381610dad7c46e4b2d655220f30f175bea0b4fd21009df99b3033afb55f302e","size":4440163}],"mandatory":false,"notes":"v1.2.1: fixes the four user-reported problems from 2026-12-05 — (1) Desktop + Start Menu shortcuts now actually launch the app (the .lnk writer stored UTF-16 in the ANSI LinkInfo fields, so Explorer resolved the target to just 'C'); (2) the app is findable — working shortcuts plus a single-instance lock, so a second launch brings the running window to the front instead of starting another copy; (3) the splash window is no longer always-on-top, so clicking Chrome while the app loads brings Chrome forward (installer window was never topmost); (4) the Agent entry point is REMOVED from the DOM entirely (button/tab/switch/checkbox, Bengali + English) instead of only disabled — no on/off toggle left for the agent to switch on, with the network guard still blocking agent requests as backstop. Price ৳499/month.","runtimeSha256":"ac3d48db58ca5abacfa2d60d548a0bee155bdb56c270914c45845fd855eec619","runtimeUrl":"https://github.com/alisaheb999/test1/releases/download/v1.1.0/Ghostae-Flow-runtime-win-x64.zip","runtimeVersion":"36.9.5","setupUrl":"https://github.com/alisaheb999/test1/releases/download/v1.1.0/Ghostae-Flow-Setup.exe","version":"1.2.1"}
