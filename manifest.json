@@ -2,15 +2,15 @@
   "files": [
     {
       "path": "resources/app.asar",
-      "sha256": "7b81db8df565749612e077ee851ca9bf53138cdae2ae87ed0aca634a180d967b",
-      "size": 4362172
+      "sha256": "315652d9fd9451ec70948e32bccdacfc3d7e4dcdb26f97364851bbeba72ff750",
+      "size": 4432691
     }
   ],
   "mandatory": false,
-  "notes": "v1.1.2: closes the AI-agent credit hole at UI + network level (agent requests are now recognised as generation and blocked unless Lower Priority), fixes own-project visibility after creation, sidebar cleanup, and fixes the init crash that left the lock uninstalled at document-start.",
+  "notes": "v1.2.0: lock self-test (fail-closed Bengali warning when a lock stops applying), credit-drop guard (blocks generation and reports when Flow credits fall), logged-out detection + session age, generation counting, rollback from the Ghostae menu, and a hardened Setup.exe that can never die silently on launch (first-statement logging, panic MessageBox, --debug console mode). Price ৳499/month.",
   "runtimeSha256": "ac3d48db58ca5abacfa2d60d548a0bee155bdb56c270914c45845fd855eec619",
   "runtimeUrl": "https://github.com/alisaheb999/test1/releases/download/v1.1.0/Ghostae-Flow-runtime-win-x64.zip",
   "runtimeVersion": "36.9.5",
   "setupUrl": "https://github.com/alisaheb999/test1/releases/download/v1.1.0/Ghostae-Flow-Setup.exe",
-  "version": "1.1.2"
+  "version": "1.2.0"
 }
