@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "path": "resources/app.asar",
+      "sha256": "e768701592aef2e606f045eaaeb5c11b77da21c101b0cdb77000aeb2817a30ec",
+      "size": 4274743
+    }
+  ],
+  "mandatory": false,
+  "notes": "v1.1.0: Ghostae top bar with More Apps, splash screen, project isolation, extra locks (Google apps grid, avatar menu, share, Flow TV), server notices and in-app updates.",
+  "runtimeSha256": "ac3d48db58ca5abacfa2d60d548a0bee155bdb56c270914c45845fd855eec619",
+  "runtimeUrl": "https://github.com/alisaheb999/test1/releases/download/v1.1.0/Ghostae-Flow-runtime-win-x64.zip",
+  "runtimeVersion": "36.9.5",
+  "setupUrl": "https://github.com/alisaheb999/test1/releases/download/v1.1.0/Ghostae-Flow-Setup.exe",
+  "version": "1.1.0"
+}
