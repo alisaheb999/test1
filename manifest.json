@@ -2,15 +2,15 @@
   "files": [
     {
       "path": "resources/app.asar",
-      "sha256": "7b99773f31b51e1630872232000af216485388ed9a5fb78fa1a5e06ff73cd911",
-      "size": 4292748
+      "sha256": "7b81db8df565749612e077ee851ca9bf53138cdae2ae87ed0aca634a180d967b",
+      "size": 4362172
     }
   ],
   "mandatory": false,
-  "notes": "v1.1.1: fixes the Bengali New Project bug — clicking '+ নতুন প্রোজেক্ট' now correctly marks the project as yours instead of bouncing you home; also keyboard activation, loading-state fallback, and a clearer note explaining why older projects are hidden.",
+  "notes": "v1.1.2: closes the AI-agent credit hole at UI + network level (agent requests are now recognised as generation and blocked unless Lower Priority), fixes own-project visibility after creation, sidebar cleanup, and fixes the init crash that left the lock uninstalled at document-start.",
   "runtimeSha256": "ac3d48db58ca5abacfa2d60d548a0bee155bdb56c270914c45845fd855eec619",
   "runtimeUrl": "https://github.com/alisaheb999/test1/releases/download/v1.1.0/Ghostae-Flow-runtime-win-x64.zip",
   "runtimeVersion": "36.9.5",
   "setupUrl": "https://github.com/alisaheb999/test1/releases/download/v1.1.0/Ghostae-Flow-Setup.exe",
-  "version": "1.1.1"
+  "version": "1.1.2"
 }
